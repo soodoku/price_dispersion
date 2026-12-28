@@ -2,84 +2,81 @@
 Wirecutter price comparison (2021-05-01 to 2026-05-02)
 ==================================================================================
 Articles: 73
-Total products: 631
-Cross-section uses latest snapshot per (article, product)
-Date range: 2021-05-01 to 2026-05-02, 70 distinct snapshot dates
+Article and product pairs: 631
+Cross-section uses latest archived comparison per (article, product)
+Date range: 2021-05-01 to 2026-05-02, 70 dates
+Raw labels (n=536): Amazon $156,486.02, lowest $147,619.30, premium 6.0%
+At least two unqualified retailers: 621
 
-[Prevalence] Amazon as a listed retailer
-  Amazon listed:        536/631  (84.9%)
-  Amazon-only listed:   0/631  (0.0%) — no comparison possible
+[Frequency] Amazon vs another retailer (n=532)
+  At the lowest price:    360/532  (67.7%)
+    strictly cheapest: 217/532 (40.8%)
+    tied for cheapest: 143/532  (26.9%)
 
-[Frequency] Amazon position when listed alongside ≥1 other retailer (n=536)
-  At the lowest price:    359/536  (67.0%)
-    strictly cheapest:    216/536  (40.3%)
-    tied for cheapest:    143/536  (26.7%)
+[Basket] One of each of the 532 article and product pairs
+  Amazon: $155,171.77
+  Lowest listed including Amazon: $146,678.29
+  Cheapest non-Amazon: $154,068.89
+  Mean non-Amazon price: $156,726.30
+  Amazon vs lowest listed: +5.8%
+  Amazon vs cheapest non-Amazon: +0.7%
+  Amazon vs mean alternative: -1.0%
+  Savings per listing at Amazon vs the cheapest non-Amazon retailer:
+    mean = $-2.07, median = $+0.00
 
-[Aggregate $] If you bought one of each across all 536 comparable products:
-  Total at Amazon:                  $   156,486
-  Total at cheapest non-Amazon alt: $   154,981
-  Total at avg non-Amazon alt:      $   157,665
-  Amazon basket vs cheapest-alt basket:  -1.0%
-  Amazon basket vs avg-alt basket:       +0.7%
-  Per-product $ savings of Amazon vs cheapest non-Amazon alt:
-    mean = $-2.81, median = $+0.00
-
-[Asymmetry]
-  When Amazon at the floor: undercuts next-cheapest by 10.4% on average
-  When Amazon above the floor: sits 24.0% above the cheapest on average
+[Asymmetry] Relative to the cheapest alternative, ties excluded
+  Strictly below by 12.8%
+  Amazon sits 23.6% above the cheapest on average
 
 Retailer leaderboard (>= 3 appearances).
   retailer                appears  at-lowest   strict  vs avg alt   wins by  loses by
-  Amazon                      536      67.0%    40.3%       -1.0%    +10.4%    +24.0%
-  Walmart                     265      55.5%    29.8%       -3.4%    +10.0%    +21.8%
-  Best Buy                    132      37.1%    21.2%       -1.2%    +11.7%    +11.1%
-  Wayfair                      48      39.6%    18.8%       -2.8%     +8.8%    +18.3%
-  REI                          48      47.9%    25.0%       -0.7%    +18.4%    +17.6%
-  Home Depot                   30      33.3%    16.7%       -1.6%    +15.1%     +9.7%
-  The Home Depot               22      36.4%    13.6%       -4.3%     +7.7%    +15.9%
-  Zappos                       22      36.4%    22.7%      -20.7%    +12.4%    +46.5%
-  Chewy                        18      55.6%    22.2%       -1.5%    +12.1%    +18.1%
-  Target                       13      69.2%    38.5%       +4.5%    +12.6%    +15.0%
-  Travelpro                    12      83.3%    16.7%       -3.0%     +1.3%    +24.4%
-  Sur La Table                 11      54.5%     0.0%       -6.6%     +0.0%    +14.5%
-  Lowe's                       10      50.0%    30.0%       -4.2%     +3.2%    +20.0%
-  Google Store                  9      66.7%    11.1%       -1.2%     +1.2%    +14.5%
-  Babylist                      8      37.5%    25.0%       -2.8%    +21.1%    +14.2%
-  Costco                        8      37.5%    37.5%       -1.1%    +22.6%    +11.8%
-  Dick's Sporting Goods         7      71.4%    14.3%       -1.0%     +1.5%     +7.0%
-  HP                            7      85.7%    42.9%       +3.7%     +1.3%     +2.1%
-  Apple                         7      14.3%     0.0%      -22.8%     +0.0%    +30.5%
-  B&H                           5     100.0%    80.0%      +18.6%    +24.1%         —
-  Lenovo                        5      20.0%     0.0%       -9.4%     +0.0%    +14.4%
-  Abt                           5      80.0%    60.0%       +8.1%     +7.7%     +0.0%
-  Backcountry                   5      80.0%    60.0%       +6.7%    +13.0%    +16.0%
-  Bed Bath & Beyond             4      50.0%    25.0%       +2.0%     +6.8%     +5.1%
-  Williams Sonoma               4      75.0%    25.0%       +5.0%     +8.3%     +0.0%
-  Samsung                       4      25.0%    25.0%       -7.2%    +25.0%    +18.2%
-  Huckberry                     4      50.0%    25.0%      -11.1%     +6.4%    +30.4%
+  Amazon                      532      67.7%    40.8%       -0.7%    +12.8%    +23.6%
+  Walmart                     265      55.5%    29.8%       -3.4%    +12.7%    +21.5%
+  Best Buy                    132      37.1%    21.2%       -1.2%    +15.2%    +11.1%
+  Home Depot                   52      34.6%    15.4%       -2.7%    +17.7%    +12.2%
+  Wayfair                      48      39.6%    18.8%       -2.8%    +12.8%    +18.3%
+  REI                          48      47.9%    25.0%       -0.7%    +23.2%    +17.6%
+  Zappos                       21      38.1%    23.8%      -16.6%    +12.2%    +41.9%
+  Chewy                        18      55.6%    22.2%       -1.5%    +18.9%    +18.1%
+  Target                       13      69.2%    38.5%       +4.5%    +16.4%    +15.0%
+  Travelpro                    12      83.3%    16.7%       -3.0%     +6.1%    +24.4%
+  Sur La Table                 11      54.5%     0.0%       -6.6%         —    +14.5%
+  Lowe's                       10      50.0%    30.0%       -2.9%     +4.6%    +12.5%
+  Google Store                  9      66.7%    11.1%       -1.2%     +6.6%    +14.5%
+  Babylist                      8      37.5%    25.0%       -2.8%    +19.4%    +14.2%
+  Dick's Sporting Goods         7      71.4%    14.3%       -1.0%     +7.1%     +7.0%
+  HP                            7      85.7%    42.9%       +3.7%     +2.4%     +2.1%
+  Costco                        6      33.3%    33.3%       +2.7%    +24.9%     +8.5%
+  Apple                         6      16.7%     0.0%      -17.2%         —    +25.4%
+  B&H                           5     100.0%    80.0%      +18.6%    +22.7%         —
+  Lenovo                        5      20.0%     0.0%       -9.4%         —    +14.4%
+  Abt                           5      80.0%    60.0%       +8.1%     +9.1%     +0.0%
+  Backcountry                   5      80.0%    60.0%       +6.7%    +13.7%    +16.0%
+  Bed Bath & Beyond             4      50.0%    25.0%       +2.0%    +12.0%     +5.1%
+  Williams Sonoma               4      75.0%    25.0%       +5.0%    +19.9%     +0.0%
+  Samsung                       4      25.0%    25.0%       -7.2%    +20.0%    +18.2%
+  Huckberry                     4      50.0%    25.0%      -11.1%    +11.4%    +30.4%
   Dell                          4       0.0%     0.0%      -21.6%         —    +50.3%
-  Away                          4     100.0%     0.0%       +0.0%     +0.0%         —
-  Whole Latte Love              4      50.0%    25.0%       +1.5%     +6.6%     +2.8%
-  1More                         4     100.0%   100.0%      +27.5%    +40.0%         —
-  Newegg                        4      75.0%    75.0%      +21.2%    +42.8%    +13.0%
-  Herman Miller                 4      75.0%    75.0%      +15.3%    +54.7%     +9.4%
-  Crate & Barrel                3      66.7%    33.3%       +5.6%    +18.5%    +10.3%
-  Google                        3      66.7%    33.3%       +7.5%     +5.0%    +11.1%
+  Away                          4     100.0%     0.0%       +0.0%         —         —
+  Whole Latte Love              4      50.0%    25.0%       +1.5%    +11.7%     +2.8%
+  1More                         4     100.0%   100.0%      +27.5%    +27.5%         —
+  Newegg                        4      75.0%    75.0%      +21.2%    +30.0%    +13.0%
+  Herman Miller                 4      75.0%    75.0%      +15.3%    +23.5%     +9.4%
+  Crate & Barrel                3      66.7%    33.3%       +5.6%    +27.1%    +10.3%
+  Google                        3      66.7%    33.3%       +7.5%     +9.1%    +11.1%
   Nordstrom                     3       0.0%     0.0%      -11.4%         —    +24.0%
-  OXO                           3      66.7%    66.7%       -2.3%     +4.0%    +14.7%
+  OXO                           3      66.7%    66.7%       -2.3%     +3.8%    +14.7%
   L.L.Bean                      3       0.0%     0.0%      -12.5%         —    +13.9%
   Saucony                       3       0.0%     0.0%      -33.6%         —    +33.6%
-  Albee Baby                    3      66.7%    66.7%      +12.4%    +18.5%     +0.0%
-  Hydro Flask                   3      33.3%     0.0%       -2.5%     +0.0%     +8.0%
+  Albee Baby                    3      66.7%    66.7%      +12.4%    +15.6%     +0.0%
+  Hydro Flask                   3      33.3%     0.0%       -2.5%         —     +8.0%
 
-[Spread] max retailer / min retailer per cross-section (n=631)
-  (0 comparisons with >10x ratio excluded as JSON-LD typos)
-  (0 groups had a price-per-month listing dropped)
-  median = 8.6%
-  p50    = 8.6%
-  p75    = 25.0%
-  p90    = 47.3%
-  p95    = 63.0%
+[Spread] max retailer / min retailer per cross-section (n=621)
+  median = 8.3%
+  p50    = 8.3%
+  p75    = 24.9%
+  p90    = 43.0%
+  p95    = 58.4%
 
 Largest spreads:
   +  199%  Dell P3421W                                              [best-monitors, 2023-12-29]
@@ -119,15 +116,90 @@ Largest spreads:
            $   40.89  Walmart
            $   80.25  Wayfair
            $   84.99  Amazon
-  +  107%  Asics GT-2000 10 (men’s)                                 [best-running-shoes, 2023-03-30]
-           $   70.00  ASICS (select colors)
-           $  144.95  Zappos
   +  103%  Magic Chef HMM1110B                                      [best-microwave, 2023-01-26]
            $   84.88  Home Depot
            $  172.11  Amazon
+  +   92%  New Balance Fresh Foam X 880v12 (men’s)                  [best-running-shoes, 2023-06-29]
+           $   64.00  eBay
+           $  122.84  Zappos
 
 ==================================================================================
-[Time series] Price evolution across snapshots (multi-snapshot articles)
+MARKDOWN TABLES (copy/paste ready)
+==================================================================================
+
+**Table 1: Amazon Price Position**
+
+| Metric | Count | Percentage |
+|--------|-------|------------|
+| Strictly cheapest | 217 | 40.8% |
+| Tied for cheapest | 143 | 26.9% |
+| Total at lowest | 360 | 67.7% |
+| Basket vs lowest listed | | +5.8% |
+| Basket vs cheapest non-Amazon | | +0.7% |
+
+**Table 2: Amazon Pricing Asymmetry**
+
+| Condition | Avg % Difference |
+|-----------|------------------|
+| Strictly below | 12.8% |
+| Strictly above | 23.6% |
+
+**Table 3: Price Spread Distribution**
+
+| Percentile | Spread |
+|------------|--------|
+| Median | 8.3% |
+| P75 | 24.9% |
+| P90 | 43.0% |
+| P95 | 58.4% |
+
+**Table 4: Retailer Leaderboard**
+
+| Retailer | Appears | At Lowest | Wins By | Loses By |
+|----------|---------|-----------|---------|----------|
+| Amazon | 532 | 67.7% | +12.8% | +23.6% |
+| Walmart | 265 | 55.5% | +12.7% | +21.5% |
+| Best Buy | 132 | 37.1% | +15.2% | +11.1% |
+| Home Depot | 52 | 34.6% | +17.7% | +12.2% |
+| Wayfair | 48 | 39.6% | +12.8% | +18.3% |
+| REI | 48 | 47.9% | +23.2% | +17.6% |
+| Zappos | 21 | 38.1% | +12.2% | +41.9% |
+| Chewy | 18 | 55.6% | +18.9% | +18.1% |
+| Target | 13 | 69.2% | +16.4% | +15.0% |
+| Travelpro | 12 | 83.3% | +6.1% | +24.4% |
+| Sur La Table | 11 | 54.5% | — | +14.5% |
+| Lowe's | 10 | 50.0% | +4.6% | +12.5% |
+| Google Store | 9 | 66.7% | +6.6% | +14.5% |
+| Babylist | 8 | 37.5% | +19.4% | +14.2% |
+| Dick's Sporting Goods | 7 | 71.4% | +7.1% | +7.0% |
+| HP | 7 | 85.7% | +2.4% | +2.1% |
+| Costco | 6 | 33.3% | +24.9% | +8.5% |
+| Apple | 6 | 16.7% | — | +25.4% |
+| B&H | 5 | 100.0% | +22.7% | — |
+| Lenovo | 5 | 20.0% | — | +14.4% |
+| Abt | 5 | 80.0% | +9.1% | +0.0% |
+| Backcountry | 5 | 80.0% | +13.7% | +16.0% |
+| Bed Bath & Beyond | 4 | 50.0% | +12.0% | +5.1% |
+| Williams Sonoma | 4 | 75.0% | +19.9% | +0.0% |
+| Samsung | 4 | 25.0% | +20.0% | +18.2% |
+| Huckberry | 4 | 50.0% | +11.4% | +30.4% |
+| Dell | 4 | 0.0% | — | +50.3% |
+| Away | 4 | 100.0% | — | — |
+| Whole Latte Love | 4 | 50.0% | +11.7% | +2.8% |
+| 1More | 4 | 100.0% | +27.5% | — |
+| Newegg | 4 | 75.0% | +30.0% | +13.0% |
+| Herman Miller | 4 | 75.0% | +23.5% | +9.4% |
+| Crate & Barrel | 3 | 66.7% | +27.1% | +10.3% |
+| Google | 3 | 66.7% | +9.1% | +11.1% |
+| Nordstrom | 3 | 0.0% | — | +24.0% |
+| OXO | 3 | 66.7% | +3.8% | +14.7% |
+| L.L.Bean | 3 | 0.0% | — | +13.9% |
+| Saucony | 3 | 0.0% | — | +33.6% |
+| Albee Baby | 3 | 66.7% | +15.6% | +0.0% |
+| Hydro Flask | 3 | 33.3% | — | +8.0% |
+
+==================================================================================
+[Time series] Archived prices before label exclusions
 ==================================================================================
 
   best-air-fryer:
@@ -1420,11 +1492,11 @@ Largest spreads:
       Amazon                  2022-07:$1399.00  2022-09:$1359.99  2022-12:$1174.49  2023-01:$1200.00  2023-02:$1299.00  2023-04:$1299.95
       Target                  2022-07:$1449.99  2022-09:$1449.99  2022-12:$1449.99  2023-01:$1449.99  2023-02:$1449.99  2023-04:$1449.99
     Apple MacBook Air (13-inch, M4, 2025)
-      Amazon                  2025-05:$ 893.90  2025-06:$ 849.00  2025-07:$ 849.00  2025-08:$ 800.00  2025-09:$ 800.00  2025-09:$ 800.00
-      Apple                   2025-05:$ 999.00  2025-06:$ 999.00  2025-07:$ 999.00  2025-08:       —  2025-09:       —  2025-09:       —
-      Best Buy                2025-05:$ 899.00  2025-06:$ 999.00  2025-07:$ 999.00  2025-08:$ 800.00  2025-09:$ 800.00  2025-09:$ 800.00
-      Costco                  2025-05:$ 850.00  2025-06:       —  2025-07:       —  2025-08:       —  2025-09:$ 800.00  2025-09:$ 800.00
-      Walmart                 2025-05:       —  2025-06:       —  2025-07:       —  2025-08:       —  2025-09:$ 799.00  2025-09:$ 799.00
+      Amazon                  2025-05-21:$ 893.90  2025-06-28:$ 849.00  2025-07-25:$ 849.00  2025-08-27:$ 800.00  2025-09-24:$ 800.00  2025-09-25:$ 800.00
+      Apple                   2025-05-21:$ 999.00  2025-06-28:$ 999.00  2025-07-25:$ 999.00  2025-08-27:       —  2025-09-24:       —  2025-09-25:       —
+      Best Buy                2025-05-21:$ 899.00  2025-06-28:$ 999.00  2025-07-25:$ 999.00  2025-08-27:$ 800.00  2025-09-24:$ 800.00  2025-09-25:$ 800.00
+      Costco                  2025-05-21:$ 850.00  2025-06-28:       —  2025-07-25:       —  2025-08-27:       —  2025-09-24:$ 800.00  2025-09-25:$ 800.00
+      Walmart                 2025-05-21:       —  2025-06-28:       —  2025-07-25:       —  2025-08-27:       —  2025-09-24:$ 799.00  2025-09-25:$ 799.00
     Apple MacBook Air (M1, 2020)
       Amazon                  2022-06:       —  2022-12:       —  2023-02:       —  2023-03:       —  2023-05:$ 800.00
       Amazon (select colors)  2022-06:       —  2022-12:       —  2023-02:       —  2023-03:$ 800.00  2023-05:       —
