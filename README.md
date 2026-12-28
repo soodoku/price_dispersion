@@ -8,36 +8,37 @@ Analysis of price variation across retailers listed in Wirecutter product recomm
 
 ### Amazon Price Position
 
-Among 536 products where Amazon was listed alongside at least one other retailer:
+Among 532 article–product pairs where Amazon was listed alongside at least one other retailer:
 
 | Metric | Value |
 |--------|-------|
-| At lowest price (total) | 67.0% |
-| — Strictly cheapest | 40.3% |
-| — Tied for cheapest | 26.7% |
-| Basket cost vs. always-cheapest | +1.0% |
+| At lowest price (total) | 67.7% |
+| — Strictly cheapest | 40.8% |
+| — Tied for cheapest | 26.9% |
+| Basket cost vs. lowest listed price | +5.8% |
+| Basket cost vs. lowest price outside Amazon | +0.7% |
 
-Amazon is at or near the lowest listed price most of the time. A consumer buying all 536 products at Amazon would pay about 1% more than one who always picked the cheapest listed retailer.
+Amazon is at or near the lowest listed price most of the time. One of each listing would cost $155,171.77 at Amazon, $146,678.29 at the cheapest listed retailer for each item, and $154,068.89 at the cheapest alternative to Amazon. These prices come from different dates. The basket is illustrative.
 
 ### Pricing Asymmetry
 
-| Condition | Avg. gap to next price |
+| Condition | Average gap relative to the cheapest alternative |
 |-----------|------------------------|
-| When Amazon is cheapest | Undercuts by 10.4% |
-| When Amazon is not cheapest | Sits 24.0% above floor |
+| Amazon strictly cheapest | 12.8% below |
+| Amazon above the lowest price | 23.6% above |
 
-Amazon's losses are proportionally larger than its wins—when it's not the cheapest, it tends to be meaningfully more expensive.
+Both averages exclude ties. Amazon was strictly cheaper in 217 comparisons and more expensive in 172.
 
 ### Price Spreads Across Retailers
 
 | Percentile | Spread (max/min − 1) |
 |------------|---------------------|
-| Median (p50) | 8.6% |
-| p75 | 25.0% |
-| p90 | 47.3% |
-| p95 | 63.0% |
+| Median (p50) | 8.3% |
+| p75 | 24.9% |
+| p90 | 43.0% |
+| p95 | 58.4% |
 
-One in ten products has a price spread exceeding 47% across listed retailers.
+About one in ten of the 621 comparisons has a price spread exceeding 43% across listed retailers.
 
 ### Retailer Comparison
 
@@ -45,30 +46,30 @@ Top retailers by frequency of appearance:
 
 | Retailer | Appearances | At Lowest | Strictly Cheapest |
 |----------|-------------|-----------|-------------------|
-| Amazon | 536 | 67.0% | 40.3% |
+| Amazon | 532 | 67.7% | 40.8% |
 | Walmart | 265 | 55.5% | 29.8% |
 | Best Buy | 132 | 37.1% | 21.2% |
+| Home Depot | 52 | 34.6% | 15.4% |
 | REI | 48 | 47.9% | 25.0% |
 | Wayfair | 48 | 39.6% | 18.8% |
-| Home Depot | 30 | 33.3% | 16.7% |
 
 ## Data
 
 - **Source:** Wirecutter articles via Internet Archive (Wayback Machine)
 - **Date range:** 2021-05-01 to 2026-05-02
 - **Articles:** 73
-- **Products:** 631 total (536 with Amazon + at least one other retailer)
+- **Article–product pairs:** 631 in the archive, 621 after checking retailer labels, including 532 with Amazon
 - **Snapshots:** 70 distinct dates
 
 ## Methodology
 
-For each article, the analysis uses the latest snapshot per (article, product) pair. Prices are extracted from JSON-LD structured data embedded in Wirecutter pages.
+Prices are extracted from JSON-LD structured data embedded in Wirecutter pages. We use the latest archived comparison for each article and product name. A name can appear in more than one article. The archive contains only comparisons with at least two listed sellers. It cannot tell us how often Amazon was the only seller.
 
-Exclusions:
-- Refurbished products
-- Bundles
-- Price-per-month listings
-- Extreme outliers (>10x ratio, likely JSON-LD typos)
+The parser screens retailer labels for non-new items and bundles. It removes a low price when the next price is at least three times as high, then excludes comparisons with a price ratio above ten. These rules can remove valid offers as well as financing quotes or mistakes.
+
+Some seller labels identify a different version of the product. For instance, one page compares a 16-inch laptop to a 14-inch model. We exclude offers with parentheses in the retailer label, combine Home Depot and The Home Depot, then require two distinct retailers. This rule can remove valid offers and cannot verify the remaining models. With the original labels, the Amazon basket costs 6.0% more than the cheapest basket across 536 listings.
+
+We calculate spread percentiles by linear interpolation between sorted values, with the minimum and maximum at the endpoints.
 
 ## Running the Analysis
 
