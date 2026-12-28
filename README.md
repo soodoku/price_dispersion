@@ -75,4 +75,5 @@ We calculate spread percentiles by linear interpolation between sorted values, w
 
 ```bash
 python3 scripts/analyze.py
+python3 -m unittest discover -s tests
 ```

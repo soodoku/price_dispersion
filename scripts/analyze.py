@@ -326,6 +326,7 @@ def main():
         print(f"\n  {slug}:")
         for prod in sorted(prods):
             dts = sorted(prods[prod].keys())
+            same_month = len({dt[:7] for dt in dts}) < len(dts)
             all_rs = set()
             for prices in prods[prod].values():
                 all_rs.update(prices.keys())
@@ -334,7 +335,8 @@ def main():
                 line = f"      {r:<22}"
                 for dt in dts:
                     p = prods[prod][dt].get(r)
-                    line += f"  {dt}:${p:>7.2f}" if p else f'  {dt}:{"—":>8}'
+                    label = dt if same_month else dt[:7]
+                    line += f"  {label}:${p:>7.2f}" if p else f'  {label}:{"—":>8}'
                 print(line)
 
 
